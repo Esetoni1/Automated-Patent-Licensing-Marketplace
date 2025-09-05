@@ -1,0 +1,19 @@
+[project]
+name = 'Automated-PL_Marketplace'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Automated-PL_Marketplace]
+path = 'contracts/Automated-PL_Marketplace.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
