@@ -228,7 +228,6 @@
     (ok true)
   )
 )
-
 ;; Licensing Functions
 (define-public (purchase-license (patent-id uint) (duration-blocks uint))
   (let 
