@@ -446,7 +446,6 @@
     (ok true)
   )
 )
-
 ;; Automated expiry check (can be called by anyone)
 (define-public (expire-license (license-id uint))
   (let 
