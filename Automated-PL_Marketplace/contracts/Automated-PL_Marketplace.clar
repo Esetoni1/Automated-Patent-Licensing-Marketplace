@@ -476,7 +476,6 @@
     (ok true)
   )
 )
-
 ;; Initialize contract
 (begin
   (var-set next-patent-id u1)
