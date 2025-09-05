@@ -146,7 +146,6 @@
     true ;; License not found, consider expired
   )
 )
-
 ;; Patent Management Functions
 (define-public (register-patent 
   (title (string-ascii 256))
