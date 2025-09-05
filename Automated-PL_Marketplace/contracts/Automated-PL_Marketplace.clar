@@ -139,7 +139,6 @@
     true ;; Patent not found, consider expired
   )
 )
-
 ;; Check if license is expired
 (define-read-only (is-license-expired (license-id uint))
   (match (map-get? licenses license-id)
