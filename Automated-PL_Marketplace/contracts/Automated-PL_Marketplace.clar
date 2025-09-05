@@ -97,7 +97,6 @@
     resolved-at: (optional uint)
   }
 )
-
 ;; Revenue tracking
 (define-map platform-revenue principal uint)
 
