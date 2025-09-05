@@ -132,7 +132,6 @@
 (define-read-only (get-dispute (license-id uint))
   (map-get? disputes license-id)
 )
-
 ;; Check if patent is expired
 (define-read-only (is-patent-expired (patent-id uint))
   (match (map-get? patents patent-id)
