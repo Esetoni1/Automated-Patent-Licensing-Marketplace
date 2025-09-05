@@ -343,7 +343,6 @@
     (ok true)
   )
 )
-
 ;; Dispute Resolution
 (define-public (initiate-dispute (license-id uint) (reason (string-ascii 512)))
   (let 
