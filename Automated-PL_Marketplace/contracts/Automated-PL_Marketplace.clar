@@ -409,7 +409,6 @@
     (ok true)
   )
 )
-
 ;; Administrative Functions
 (define-public (set-platform-fee (new-fee-percent uint))
   (begin
